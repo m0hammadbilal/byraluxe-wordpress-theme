@@ -1,0 +1,65 @@
+[
+ {
+  "slug": "faq-1",
+  "q": "What is in the Crushed Pearl Body Butter?",
+  "a": "A rich blend of butters, oils and pearl powder. Shea, kokum, cupuaçu, safflower and green coffee form the emollient base, arrowroot helps keep the finish from feeling excessively greasy, and crushed pearl powder lends a luminous look.",
+  "group": "The products",
+  "menu_order": 1
+ },
+ {
+  "slug": "faq-2",
+  "q": "Will the body butter feel greasy?",
+  "a": "It is rich, but it is made with a non-greasy finish in mind: arrowroot helps keep the feel from being excessively greasy, so skin feels soft, smooth and silky.",
+  "group": "The products",
+  "menu_order": 2
+ },
+ {
+  "slug": "faq-3",
+  "q": "Which fragrances are available?",
+  "a": "The Crushed Pearl Body Butter and the Sugar Scrub each come in two fragrances: Safarious (a male fragrance) and Ifadara (a female fragrance). The Hyaluronic + Aloe Serum and the Natural Deodorant are fragrance-free.",
+  "group": "The products",
+  "menu_order": 3
+ },
+ {
+  "slug": "faq-4",
+  "q": "Is the serum fragrance-free?",
+  "a": "Yes. The Hyaluronic + Aloe Serum is a simple, fragrance-free formula, free of added fragrance.",
+  "group": "The products",
+  "menu_order": 4
+ },
+ {
+  "slug": "faq-5",
+  "q": "When do I use the serum?",
+  "a": "Morning and evening. Apply it to slightly damp skin and follow with moisturizer to help seal in hydration. It works before moisturizer, sunscreen or makeup.",
+  "group": "The products",
+  "menu_order": 5
+ },
+ {
+  "slug": "faq-6",
+  "q": "Does the Natural Deodorant contain aluminum?",
+  "a": "No. It is aluminum free, paraben free, fragrance free and cruelty free.",
+  "group": "The products",
+  "menu_order": 6
+ },
+ {
+  "slug": "faq-7",
+  "q": "How does the deodorant work?",
+  "a": "Magnesium oil and sodium bicarbonate work together to neutralize odor, while tapioca starch and kaolin clay help absorb moisture for a clean, dry feel.",
+  "group": "The products",
+  "menu_order": 7
+ },
+ {
+  "slug": "faq-8",
+  "q": "What does the Sugar Scrub do?",
+  "a": "It gently exfoliates and cleanses in one step. Sugar crystals buff away dead surface skin cells and a whipped soap base creates a creamy lather. It is great for rough areas such as elbows, knees, legs, hands and feet.",
+  "group": "The products",
+  "menu_order": 8
+ },
+ {
+  "slug": "faq-9",
+  "q": "What should I use after the scrub?",
+  "a": "Exfoliation creates a smoother surface before applying body butter, lotion or body oil, so the Crushed Pearl Body Butter is a natural next step.",
+  "group": "The products",
+  "menu_order": 9
+ }
+]

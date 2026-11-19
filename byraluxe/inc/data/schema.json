@@ -1,0 +1,3307 @@
+{
+ "version": "1.0.0",
+ "pages": {
+  "home": {
+   "title": "Home",
+   "slug": "home",
+   "template": "page-templates/home.php",
+   "front": true,
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "The art of body care"
+      },
+      {
+       "name": "heading",
+       "label": "Headline",
+       "type": "text",
+       "default": "Indulge in the art of *self-care.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "cta1",
+       "label": "Primary button",
+       "type": "link",
+       "default": {
+        "title": "Explore the collection",
+        "url": "{shop}",
+        "target": ""
+       }
+      },
+      {
+       "name": "cta2",
+       "label": "Secondary button",
+       "type": "link",
+       "default": {
+        "title": "Discover Byraluxe",
+        "url": "{story}",
+        "target": ""
+       }
+      },
+      {
+       "name": "img_left",
+       "label": "Left photo",
+       "type": "image",
+       "default": "hero-left.webp",
+       "instructions": "Suggested ratio 4:5 portrait (1122 x 1402). Alt text is edited in the Media Library."
+      },
+      {
+       "name": "img_right",
+       "label": "Right photo",
+       "type": "image",
+       "default": "hero-right.webp",
+       "instructions": "Suggested ratio 4:5 portrait (1122 x 1402). Alt text is edited in the Media Library."
+      }
+     ]
+    },
+    {
+     "key": "circles",
+     "label": "Product circles",
+     "fields": [
+      {
+       "name": "sr_heading",
+       "label": "Screen-reader heading",
+       "type": "text",
+       "default": "Shop by product",
+       "instructions": "Not shown visually."
+      },
+      {
+       "name": "products",
+       "label": "Products",
+       "type": "relationship",
+       "post_type": "product",
+       "default": [
+        "sugar-scrub",
+        "crushed-pearl-body-butter",
+        "hyaluronic-aloe-serum",
+        "natural-deodorant"
+       ],
+       "instructions": "Choose products and drag to reorder. Name, price and images come from the product itself."
+      }
+     ]
+    },
+    {
+     "key": "marquee1",
+     "label": "Dark marquee",
+     "fields": [
+      {
+       "name": "items",
+       "label": "Items",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "text",
+         "label": "Text",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-sparkles",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        }
+       ],
+       "default": [
+        {
+         "text": "Nourish your skin",
+         "icon": "i-drop"
+        },
+        {
+         "text": "Elevate your ritual",
+         "icon": "i-sun"
+        },
+        {
+         "text": "Indulge in luxury",
+         "icon": "i-pearl"
+        },
+        {
+         "text": "Discover Byraluxe",
+         "icon": "i-sparkles"
+        }
+       ],
+       "title_from": "text",
+       "instructions": "Scrolling strip. Add, remove or reorder items."
+      }
+     ]
+    },
+    {
+     "key": "about",
+     "label": "About",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "About Byraluxe"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Where everyday rituals become *quietly luxurious.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "img_a",
+       "label": "Large photo",
+       "type": "image",
+       "default": "about-a.webp",
+       "instructions": "Suggested ratio 4:5 portrait. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "img_b",
+       "label": "Wide photo",
+       "type": "image",
+       "default": "about-b.webp",
+       "instructions": "Suggested ratio 4:3 landscape. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "badge",
+       "label": "Rotating badge text",
+       "type": "text",
+       "default": "Byraluxe ✦ Luxury body care ✦ Four essentials ✦"
+      },
+      {
+       "name": "badge_icon",
+       "label": "Badge icon",
+       "type": "select",
+       "choices": [
+        "i-drop",
+        "i-leaf",
+        "i-sun",
+        "i-sparkle",
+        "i-sparkles",
+        "i-pearl",
+        "i-jar",
+        "i-dropper",
+        "i-stick",
+        "i-aloe",
+        "i-hands",
+        "i-shield",
+        "i-heart",
+        "i-flower",
+        "i-sugar",
+        "i-bag",
+        "i-search",
+        "i-user",
+        "i-arrow",
+        "i-arrow-ur",
+        "i-chev-l",
+        "i-chev-r",
+        "i-chev-d",
+        "i-plus",
+        "i-minus",
+        "i-close",
+        "i-menu",
+        "i-check",
+        "i-mail",
+        "i-chat",
+        "i-box",
+        "i-feather",
+        "i-hex",
+        "i-noalu",
+        "i-rabbit",
+        "i-sunmoon",
+        "i-wave",
+        "i-bubbles",
+        "i-swirl",
+        "i-exfoliate",
+        "i-sheet",
+        "i-bean",
+        "i-nut",
+        "i-lotus",
+        "i-gift",
+        "i-lock",
+        "i-trash"
+       ],
+       "default": "i-drop",
+       "instructions": "Pick an icon from the Byraluxe icon set."
+      },
+      {
+       "name": "text",
+       "label": "Paragraph",
+       "type": "textarea",
+       "default": "Byraluxe is body care in four essentials: a whipped sugar scrub, a crushed pearl body butter, a hyaluronic and aloe serum and a natural deodorant. Each arrives in black-and-gold packaging, and each product sheet says exactly what is inside and what it does.",
+       "rows": 4
+      },
+      {
+       "name": "button",
+       "label": "Button",
+       "type": "link",
+       "default": {
+        "title": "Explore more",
+        "url": "{story}",
+        "target": ""
+       }
+      },
+      {
+       "name": "band",
+       "label": "Image-filled band text",
+       "type": "text",
+       "default": "Radiant. Refined.",
+       "instructions": "Large decorative line under the About section."
+      }
+     ]
+    },
+    {
+     "key": "featured",
+     "label": "Featured products",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "The collection"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Your ritual, *beautifully refined.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "link",
+       "label": "Link",
+       "type": "link",
+       "default": {
+        "title": "Shop all",
+        "url": "{shop}",
+        "target": ""
+       }
+      },
+      {
+       "name": "products",
+       "label": "Products in carousel",
+       "type": "relationship",
+       "post_type": "product",
+       "default": [
+        "sugar-scrub",
+        "crushed-pearl-body-butter",
+        "hyaluronic-aloe-serum",
+        "natural-deodorant"
+       ],
+       "instructions": "Choose products and drag to reorder. Name, price and images come from the product itself."
+      }
+     ]
+    },
+    {
+     "key": "spotlight",
+     "label": "Product spotlight",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Product star"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Softness, *elevated.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "product",
+       "label": "Spotlight product",
+       "type": "post_object",
+       "post_type": "product",
+       "default": "crushed-pearl-body-butter"
+      },
+      {
+       "name": "lead",
+       "label": "Lead text",
+       "type": "textarea",
+       "default": "Dry skin? Wrap it in a little luxury. Meet Byraluxe Crushed Pearl Body Butter, a rich, nourishing moisturizer that helps soften rough-feeling skin and leave it feeling smooth, silky, and beautifully radiant.",
+       "rows": 4
+      },
+      {
+       "name": "image",
+       "label": "Photo",
+       "type": "image",
+       "default": "spotlight.webp",
+       "instructions": "Suggested ratio 4:3 landscape. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "benefits",
+       "label": "Mini benefits",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-sparkles",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        },
+        {
+         "name": "title",
+         "label": "Title",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "text",
+         "label": "Text",
+         "type": "textarea",
+         "default": "",
+         "rows": 3
+        }
+       ],
+       "default": [
+        {
+         "icon": "i-leaf",
+         "title": "Nourish",
+         "text": "A rich emollient base of shea, kokum, cupuaçu, safflower and green coffee."
+        },
+        {
+         "icon": "i-drop",
+         "title": "Soften",
+         "text": "High butter content for rough, dry-feeling skin."
+        },
+        {
+         "icon": "i-sun",
+         "title": "Illuminate",
+         "text": "Pearl powder for a luminous, radiant look."
+        },
+        {
+         "icon": "i-swirl",
+         "title": "Non-greasy",
+         "text": "Arrowroot helps keep the finish from feeling heavy."
+        }
+       ],
+       "title_from": "title"
+      },
+      {
+       "name": "button_label",
+       "label": "Button label",
+       "type": "text",
+       "default": "Crushed Pearl Body Butter"
+      }
+     ]
+    },
+    {
+     "key": "statement",
+     "label": "Statement line",
+     "fields": [
+      {
+       "name": "part1",
+       "label": "Words 1",
+       "type": "text",
+       "default": "Make every day feel"
+      },
+      {
+       "name": "pill1",
+       "label": "Pill image 1",
+       "type": "image",
+       "default": "pill-pearl.webp",
+       "instructions": "Suggested ratio 16:9 wide. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "part2",
+       "label": "Words 2 (gold)",
+       "type": "text",
+       "default": "*soft,*"
+      },
+      {
+       "name": "pill2",
+       "label": "Pill image 2",
+       "type": "image",
+       "default": "pill-sugar.webp",
+       "instructions": "Suggested ratio 16:9 wide. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "part3",
+       "label": "Words 3",
+       "type": "text",
+       "default": "radiant"
+      },
+      {
+       "name": "pill3",
+       "label": "Pill image 3",
+       "type": "image",
+       "default": "pill-gel.webp",
+       "instructions": "Suggested ratio 16:9 wide. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "part4",
+       "label": "Words 4 (gold)",
+       "type": "text",
+       "default": "*and refined.*"
+      }
+     ]
+    },
+    {
+     "key": "ritual",
+     "label": "Ritual",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Your daily moment of luxury"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "One ritual. *Four steps.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "steps",
+       "label": "Steps",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "product",
+         "label": "Product",
+         "type": "post_object",
+         "post_type": "product",
+         "default": ""
+        },
+        {
+         "name": "number",
+         "label": "Number",
+         "type": "text",
+         "default": "01"
+        },
+        {
+         "name": "verb",
+         "label": "Verb",
+         "type": "text",
+         "default": "Exfoliate"
+        },
+        {
+         "name": "line",
+         "label": "Line",
+         "type": "textarea",
+         "default": "",
+         "rows": 2
+        }
+       ],
+       "default": [
+        {
+         "product": "sugar-scrub",
+         "number": "01",
+         "verb": "Exfoliate",
+         "line": "Buff away dull surface skin and cleanse in one whipped step."
+        },
+        {
+         "product": "hyaluronic-aloe-serum",
+         "number": "02",
+         "verb": "Hydrate",
+         "line": "Lightweight hyaluronic hydration, morning and evening."
+        },
+        {
+         "product": "crushed-pearl-body-butter",
+         "number": "03",
+         "verb": "Nourish",
+         "line": "Rich butters and pearl powder for a soft, luminous finish."
+        },
+        {
+         "product": "natural-deodorant",
+         "number": "04",
+         "verb": "Refresh",
+         "line": "Clean, aluminum-free freshness that nourishes delicate skin."
+        }
+       ],
+       "title_from": "verb",
+       "instructions": "Each step shows the chosen product, its name, price link and its Ritual image."
+      },
+      {
+       "name": "note",
+       "label": "Footnote",
+       "type": "text",
+       "default": "A suggested order, not a prescribed one. Use what your skin is asking for."
+      }
+     ]
+    },
+    {
+     "key": "panels",
+     "label": "Ingredient panels",
+     "fields": [
+      {
+       "name": "items",
+       "label": "Panels",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "image",
+         "label": "Photo",
+         "type": "image",
+         "default": "",
+         "instructions": "Suggested ratio 2:3 portrait. Alt text is edited in the Media Library."
+        },
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-nut",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        },
+        {
+         "name": "title",
+         "label": "Title",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "accent",
+         "label": "Gold italic words",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "button",
+         "label": "Button",
+         "type": "link",
+         "default": {
+          "title": "Explore ingredients",
+          "url": "{ingredients}",
+          "target": ""
+         }
+        }
+       ],
+       "default": [
+        {
+         "image": "panel-shea.webp",
+         "icon": "i-nut",
+         "title": "Shea & kokum",
+         "accent": "the rich base",
+         "button": {
+          "title": "Explore ingredients",
+          "url": "{ingredients}",
+          "target": ""
+         }
+        },
+        {
+         "image": "panel-pearl.webp",
+         "icon": "i-pearl",
+         "title": "Crushed pearl",
+         "accent": "the glow",
+         "button": {
+          "title": "Explore ingredients",
+          "url": "{ingredients}",
+          "target": ""
+         }
+        },
+        {
+         "image": "panel-aloe.webp",
+         "icon": "i-aloe",
+         "title": "Aloe & hyaluronic",
+         "accent": "the drink of water",
+         "button": {
+          "title": "Explore ingredients",
+          "url": "{ingredients}",
+          "target": ""
+         }
+        }
+       ],
+       "title_from": "title"
+      }
+     ]
+    },
+    {
+     "key": "why",
+     "label": "Why Byraluxe",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "The Byraluxe difference"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Care in *every detail.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "items",
+       "label": "Benefits",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-sparkles",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        },
+        {
+         "name": "title",
+         "label": "Title",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "text",
+         "label": "Text",
+         "type": "textarea",
+         "default": "",
+         "rows": 3
+        }
+       ],
+       "default": [
+        {
+         "icon": "i-swirl",
+         "title": "A rich, non-greasy finish",
+         "text": "Arrowroot helps keep the Crushed Pearl Body Butter from feeling excessively greasy."
+        },
+        {
+         "icon": "i-leaf",
+         "title": "Fragrance-free where it counts",
+         "text": "The Hyaluronic + Aloe Serum and the Natural Deodorant are both fragrance-free."
+        },
+        {
+         "icon": "i-noalu",
+         "title": "Aluminum and paraben free",
+         "text": "The Natural Deodorant is aluminum free, paraben free and cruelty free."
+        },
+        {
+         "icon": "i-drop",
+         "title": "Hydration, kept simple",
+         "text": "Hyaluronic acid and glycerin help skin attract and hold on to moisture."
+        },
+        {
+         "icon": "i-sheet",
+         "title": "Ingredients, explained",
+         "text": "Every product sheet names the key ingredients and what each one does."
+        },
+        {
+         "icon": "i-sparkles",
+         "title": "Luxury, every day",
+         "text": "Whipped textures and a four-step ritual that turn routine into a moment."
+        }
+       ],
+       "title_from": "title"
+      }
+     ]
+    },
+    {
+     "key": "marquee2",
+     "label": "Champagne marquee",
+     "fields": [
+      {
+       "name": "items",
+       "label": "Items",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "text",
+         "label": "Text",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-sparkles",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        }
+       ],
+       "default": [
+        {
+         "text": "Sugar Scrub",
+         "icon": "i-exfoliate"
+        },
+        {
+         "text": "Body Butter",
+         "icon": "i-jar"
+        },
+        {
+         "text": "Hyaluronic Serum",
+         "icon": "i-dropper"
+        },
+        {
+         "text": "Natural Deodorant",
+         "icon": "i-stick"
+        }
+       ],
+       "title_from": "text",
+       "instructions": "Scrolling strip. Add, remove or reorder items."
+      }
+     ]
+    },
+    {
+     "key": "notes",
+     "label": "Product notes carousel",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "From the product sheets"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Beautiful rituals, *in a line.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "items",
+       "label": "Notes",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "icon",
+         "label": "Source icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-sheet",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        },
+        {
+         "name": "quote",
+         "label": "Quote",
+         "type": "text",
+         "default": "",
+         "instructions": "Wrap emphasised words in asterisks."
+        },
+        {
+         "name": "source",
+         "label": "Source label",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "product",
+         "label": "Product",
+         "type": "post_object",
+         "post_type": "product",
+         "default": ""
+        }
+       ],
+       "default": [
+        {
+         "icon": "i-sheet",
+         "quote": "Gently *exfoliates*, cleanses and leaves skin feeling soft.",
+         "source": "Sugar Scrub sheet",
+         "product": "sugar-scrub"
+        },
+        {
+         "icon": "i-sheet",
+         "quote": "A rich, *non-greasy* finish with a soft, smooth, silky feel.",
+         "source": "Body Butter sheet",
+         "product": "crushed-pearl-body-butter"
+        },
+        {
+         "icon": "i-sheet",
+         "quote": "Lightweight hydration, *without the heaviness* of a cream.",
+         "source": "Serum sheet",
+         "product": "hyaluronic-aloe-serum"
+        },
+        {
+         "icon": "i-sheet",
+         "quote": "Effortless freshness. *Confidently natural.*",
+         "source": "Deodorant sheet",
+         "product": "natural-deodorant"
+        }
+       ],
+       "title_from": "source"
+      }
+     ]
+    },
+    {
+     "key": "faq",
+     "label": "FAQ",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Questions"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Discover more *in our FAQs.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "faqs",
+       "label": "Questions shown",
+       "type": "relationship",
+       "post_type": "bx_faq",
+       "default": [
+        "faq-1",
+        "faq-2",
+        "faq-3",
+        "faq-4",
+        "faq-5"
+       ],
+       "instructions": "Choose FAQs and drag to reorder. Questions and answers are edited under FAQs in the admin menu."
+      },
+      {
+       "name": "link",
+       "label": "Link",
+       "type": "link",
+       "default": {
+        "title": "All FAQs",
+        "url": "{faqs}",
+        "target": ""
+       }
+      },
+      {
+       "name": "help_image",
+       "label": "Help card: Image",
+       "type": "image",
+       "default": "help-home.webp",
+       "instructions": "Suggested ratio 1:1. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "help_heading",
+       "label": "Help card: Heading",
+       "type": "text",
+       "default": "Still need help?"
+      },
+      {
+       "name": "help_text",
+       "label": "Help card: Text",
+       "type": "textarea",
+       "default": "Send us a note and we will get back to you.",
+       "rows": 2
+      },
+      {
+       "name": "help_button",
+       "label": "Help card: Button",
+       "type": "link",
+       "default": {
+        "title": "Contact us",
+        "url": "{contact}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "mosaic",
+     "label": "Image mosaic",
+     "fields": [
+      {
+       "name": "images",
+       "label": "Images",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "image",
+         "label": "Photo",
+         "type": "image",
+         "default": "",
+         "instructions": "Suggested ratio 1:1 square. Alt text is edited in the Media Library."
+        }
+       ],
+       "default": [
+        {
+         "image": "mosaic-1.webp"
+        },
+        {
+         "image": "mosaic-2.webp"
+        },
+        {
+         "image": "mosaic-3.webp"
+        },
+        {
+         "image": "mosaic-4.webp"
+        },
+        {
+         "image": "mosaic-5.webp"
+        },
+        {
+         "image": "mosaic-6.webp"
+        },
+        {
+         "image": "mosaic-7.webp"
+        },
+        {
+         "image": "mosaic-8.webp"
+        }
+       ],
+       "instructions": "Eight square photos: the first four sit above and the last four below the centre card.",
+       "min": 8,
+       "max": 8,
+       "title_from": null
+      },
+      {
+       "name": "icon",
+       "label": "Centre icon",
+       "type": "select",
+       "choices": [
+        "i-drop",
+        "i-leaf",
+        "i-sun",
+        "i-sparkle",
+        "i-sparkles",
+        "i-pearl",
+        "i-jar",
+        "i-dropper",
+        "i-stick",
+        "i-aloe",
+        "i-hands",
+        "i-shield",
+        "i-heart",
+        "i-flower",
+        "i-sugar",
+        "i-bag",
+        "i-search",
+        "i-user",
+        "i-arrow",
+        "i-arrow-ur",
+        "i-chev-l",
+        "i-chev-r",
+        "i-chev-d",
+        "i-plus",
+        "i-minus",
+        "i-close",
+        "i-menu",
+        "i-check",
+        "i-mail",
+        "i-chat",
+        "i-box",
+        "i-feather",
+        "i-hex",
+        "i-noalu",
+        "i-rabbit",
+        "i-sunmoon",
+        "i-wave",
+        "i-bubbles",
+        "i-swirl",
+        "i-exfoliate",
+        "i-sheet",
+        "i-bean",
+        "i-nut",
+        "i-lotus",
+        "i-gift",
+        "i-lock",
+        "i-trash"
+       ],
+       "default": "i-sparkles",
+       "instructions": "Pick an icon from the Byraluxe icon set."
+      },
+      {
+       "name": "heading",
+       "label": "Centre heading",
+       "type": "text",
+       "default": "Inside the world of Byraluxe"
+      },
+      {
+       "name": "text",
+       "label": "Centre text",
+       "type": "textarea",
+       "default": "Textures, ingredients and rituals, in black and gold.",
+       "rows": 2
+      },
+      {
+       "name": "button",
+       "label": "Button",
+       "type": "link",
+       "default": {
+        "title": "Shop the collection",
+        "url": "{shop}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "closing",
+     "label": "Closing call to action",
+     "fields": [
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Your skin, treated *like a pearl.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "cta1",
+       "label": "Primary button",
+       "type": "link",
+       "default": {
+        "title": "Shop the collection",
+        "url": "{shop}",
+        "target": ""
+       }
+      },
+      {
+       "name": "cta2",
+       "label": "Secondary button",
+       "type": "link",
+       "default": {
+        "title": "Read the ingredients",
+        "url": "{ingredients}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Byraluxe | Luxury body care in black and gold"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Byraluxe is luxury body care in four essentials: a whipped sugar scrub, crushed pearl body butter, hyaluronic and aloe serum and a natural deodorant.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "shop": {
+   "title": "Shop",
+   "slug": "shop",
+   "template": "page-templates/shop.php",
+   "woo": "shop",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "The collection"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Your ritual, *beautifully refined.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Four essentials in black-and-gold packaging. Choose the one your skin is asking for, or bring them all home.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "band",
+     "label": "Full ritual banner",
+     "fields": [
+      {
+       "name": "image",
+       "label": "Photo",
+       "type": "image",
+       "default": "group-dark.webp",
+       "instructions": "Suggested ratio 16:9 landscape. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "The full ritual"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "All four, *in order.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "text",
+       "label": "Text",
+       "type": "textarea",
+       "default": "Exfoliate, hydrate, nourish, refresh. See how the four work together, then choose your fragrance on the body butter and the scrub.",
+       "rows": 4
+      },
+      {
+       "name": "button",
+       "label": "Button",
+       "type": "link",
+       "default": {
+        "title": "See the ritual",
+        "url": "{home}#ritual",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Shop all | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Shop the four Byraluxe essentials: Sugar Scrub, Crushed Pearl Body Butter, Hyaluronic + Aloe Serum and Natural Deodorant.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "story": {
+   "title": "Our Story",
+   "slug": "our-story",
+   "template": "page-templates/story.php",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "image",
+       "label": "Background photo",
+       "type": "image",
+       "default": "group-light.webp",
+       "instructions": "Suggested ratio 3:2 landscape. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Our story"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Luxury, made for *every day.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Byraluxe is built on one idea: the moments you give yourself every day deserve to feel like a small luxury.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "why",
+     "label": "Why I started",
+     "fields": [
+      {
+       "name": "image",
+       "label": "Photo",
+       "type": "image",
+       "default": "story-a.webp",
+       "instructions": "Suggested ratio 4:5 portrait. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Why I started"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "I wanted to make more *informed choices.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "text",
+       "label": "Founder story, part 1",
+       "type": "textarea",
+       "default": "I started making my own body care because I was tired of wondering how my skin would react every time I tried something new. When products I’d bought to care for my skin left it feeling irritated, I started paying closer attention to the ingredient lists. I also had questions about how some of the ingredients I used daily might affect my hormone balance. I wanted to make more informed choices about what I put on my body.",
+       "rows": 8
+      }
+     ]
+    },
+    {
+     "key": "words",
+     "label": "Founder story, part 2",
+     "fields": [
+      {
+       "name": "p1",
+       "label": "Paragraph",
+       "type": "textarea",
+       "default": "As I began sharing what I made, I heard familiar stories from people who were dealing with skin irritation and asking their own questions about ingredients. Those conversations made me realize how many of us wanted the same thing. We wanted body care that felt good to use and made it easy to see what we were putting on our skin.",
+       "rows": 6
+      },
+      {
+       "name": "big",
+       "label": "Big statement",
+       "type": "text",
+       "default": "*That’s why I created Byraluxe.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "p2",
+       "label": "Closing paragraph",
+       "type": "textarea",
+       "default": "I make body care with carefully chosen, naturally derived ingredients and share what goes into each product so you can decide what feels right for you. I want the few minutes you spend caring for your skin each day to be something you look forward to.",
+       "rows": 6
+      },
+      {
+       "name": "cta1",
+       "label": "Primary button",
+       "type": "link",
+       "default": {
+        "title": "See every ingredient",
+        "url": "{ingredients}",
+        "target": ""
+       }
+      },
+      {
+       "name": "cta2",
+       "label": "Secondary button",
+       "type": "link",
+       "default": {
+        "title": "Shop the collection",
+        "url": "{shop}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "care",
+     "label": "What we care about",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "What we care about"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Thoughtful, *beautifully made.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "items",
+       "label": "Pillars",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-sparkles",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        },
+        {
+         "name": "title",
+         "label": "Title",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "text",
+         "label": "Text",
+         "type": "textarea",
+         "default": "",
+         "rows": 3
+        }
+       ],
+       "default": [
+        {
+         "icon": "i-hands",
+         "title": "Thoughtful care",
+         "text": "Ingredients are named and explained, so you know what is in each jar and why it is there."
+        },
+        {
+         "icon": "i-swirl",
+         "title": "Beautiful textures",
+         "text": "Whipped scrub, silky body butter and a lightweight serum, made to be a pleasure to use."
+        },
+        {
+         "icon": "i-sparkles",
+         "title": "Everyday indulgence",
+         "text": "Not a special occasion: a few unhurried minutes, every day."
+        }
+       ],
+       "title_from": "title"
+      }
+     ]
+    },
+    {
+     "key": "signature",
+     "label": "The signature",
+     "fields": [
+      {
+       "name": "image",
+       "label": "Photo",
+       "type": "image",
+       "default": "story-b.webp",
+       "instructions": "Suggested ratio 3:2 landscape. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "The signature"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Black, gold *and cream.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "text",
+       "label": "Text",
+       "type": "textarea",
+       "default": "The packaging says it before the product does: a black label, gold foil lettering and a gold droplet that holds the letter B. Inside, the textures are rich, pale and soft.",
+       "rows": 4
+      },
+      {
+       "name": "link",
+       "label": "Link",
+       "type": "link",
+       "default": {
+        "title": "Explore the ingredients",
+        "url": "{ingredients}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "four",
+     "label": "Meet the four",
+     "fields": [
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Meet the *four.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "products",
+       "label": "Products",
+       "type": "relationship",
+       "post_type": "product",
+       "default": [
+        "sugar-scrub",
+        "crushed-pearl-body-butter",
+        "hyaluronic-aloe-serum",
+        "natural-deodorant"
+       ],
+       "instructions": "Choose products and drag to reorder. Name, price and images come from the product itself."
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Our Story | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Why Byraluxe exists: body care made with carefully chosen, naturally derived ingredients, with what goes into each product shared openly.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "ingredients": {
+   "title": "Ingredients & Philosophy",
+   "slug": "ingredients",
+   "template": "page-templates/ingredients.php",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Ingredients & philosophy"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Thoughtfully chosen. *Beautifully experienced.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "We name every key ingredient and say what it does. Here is the full list, product by product, taken from the Byraluxe product sheets.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "sheets",
+     "label": "Product sheets",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Full product sheets"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Every ingredient, *and what it does.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "note",
+       "label": "Hint",
+       "type": "text",
+       "default": "Drag or scroll. Tap a sheet to enlarge."
+      }
+     ]
+    },
+    {
+     "key": "free",
+     "label": "Free from",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Free from"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "What is *left out.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "items",
+       "label": "Items",
+       "type": "repeater",
+       "sub": [
+        {
+         "name": "icon",
+         "label": "Icon",
+         "type": "select",
+         "choices": [
+          "i-drop",
+          "i-leaf",
+          "i-sun",
+          "i-sparkle",
+          "i-sparkles",
+          "i-pearl",
+          "i-jar",
+          "i-dropper",
+          "i-stick",
+          "i-aloe",
+          "i-hands",
+          "i-shield",
+          "i-heart",
+          "i-flower",
+          "i-sugar",
+          "i-bag",
+          "i-search",
+          "i-user",
+          "i-arrow",
+          "i-arrow-ur",
+          "i-chev-l",
+          "i-chev-r",
+          "i-chev-d",
+          "i-plus",
+          "i-minus",
+          "i-close",
+          "i-menu",
+          "i-check",
+          "i-mail",
+          "i-chat",
+          "i-box",
+          "i-feather",
+          "i-hex",
+          "i-noalu",
+          "i-rabbit",
+          "i-sunmoon",
+          "i-wave",
+          "i-bubbles",
+          "i-swirl",
+          "i-exfoliate",
+          "i-sheet",
+          "i-bean",
+          "i-nut",
+          "i-lotus",
+          "i-gift",
+          "i-lock",
+          "i-trash"
+         ],
+         "default": "i-leaf",
+         "instructions": "Pick an icon from the Byraluxe icon set."
+        },
+        {
+         "name": "title",
+         "label": "Title",
+         "type": "text",
+         "default": ""
+        },
+        {
+         "name": "sub",
+         "label": "Applies to",
+         "type": "text",
+         "default": ""
+        }
+       ],
+       "default": [
+        {
+         "icon": "i-noalu",
+         "title": "Aluminum free",
+         "sub": "Natural Deodorant"
+        },
+        {
+         "icon": "i-shield",
+         "title": "Paraben free",
+         "sub": "Natural Deodorant"
+        },
+        {
+         "icon": "i-leaf",
+         "title": "Fragrance free",
+         "sub": "Serum and Deodorant"
+        },
+        {
+         "icon": "i-rabbit",
+         "title": "Cruelty free",
+         "sub": "Natural Deodorant"
+        }
+       ],
+       "title_from": "title"
+      }
+     ]
+    },
+    {
+     "key": "philosophy",
+     "label": "Philosophy",
+     "fields": [
+      {
+       "name": "image",
+       "label": "Photo",
+       "type": "image",
+       "default": "ingredients.webp",
+       "instructions": "Suggested ratio 4:5 portrait. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Philosophy"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Because every ritual *deserves luxury.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "text",
+       "label": "Text",
+       "type": "textarea",
+       "default": "Rich butters, plant-derived oils, hyaluronic acid, aloe and pearl powder: each chosen for a reason you can read on the product sheet. Luxury here means clarity as much as texture.",
+       "rows": 4
+      },
+      {
+       "name": "button",
+       "label": "Button",
+       "type": "link",
+       "default": {
+        "title": "Shop the collection",
+        "url": "{shop}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Ingredients & Philosophy | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Every Byraluxe ingredient and what it does: shea, kokum, pearl powder, hyaluronic acid, aloe vera, sugar crystals, magnesium and more.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "faqs": {
+   "title": "FAQs",
+   "slug": "faqs",
+   "template": "page-templates/faqs.php",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Questions"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Discover more in our *FAQs.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Straight answers, taken from the product sheets.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "help",
+     "label": "Help card",
+     "fields": [
+      {
+       "name": "image",
+       "label": "Image",
+       "type": "image",
+       "default": "help-faq.webp",
+       "instructions": "Suggested ratio 1:1. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Still need help?"
+      },
+      {
+       "name": "text",
+       "label": "Text",
+       "type": "textarea",
+       "default": "Send us a note and we will get back to you.",
+       "rows": 2
+      },
+      {
+       "name": "button",
+       "label": "Button",
+       "type": "link",
+       "default": {
+        "title": "Contact us",
+        "url": "{contact}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "FAQs | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Answers about Byraluxe products: ingredients, how to use them and fragrances.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "contact": {
+   "title": "Contact",
+   "slug": "contact",
+   "template": "page-templates/contact.php",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Contact"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "We would love to *hear from you.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Questions about a product, an order or a ritual? Send a note.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "form",
+     "label": "Contact form",
+     "fields": [
+      {
+       "name": "form_id",
+       "label": "Contact Form 7 form ID",
+       "type": "number",
+       "default": "{cf7:contact}",
+       "instructions": "Filled in automatically by setup. Edit the form itself under Contact > Contact Forms."
+      }
+     ]
+    },
+    {
+     "key": "side",
+     "label": "Side column",
+     "fields": [
+      {
+       "name": "help_image",
+       "label": "Help card: Image",
+       "type": "image",
+       "default": "help-contact.webp",
+       "instructions": "Suggested ratio 1:1. Alt text is edited in the Media Library."
+      },
+      {
+       "name": "help_heading",
+       "label": "Help card: Heading",
+       "type": "text",
+       "default": "Ritual questions?"
+      },
+      {
+       "name": "help_text",
+       "label": "Help card: Text",
+       "type": "textarea",
+       "default": "The FAQs answer most product questions.",
+       "rows": 2
+      },
+      {
+       "name": "help_button",
+       "label": "Help card: Button",
+       "type": "link",
+       "default": {
+        "title": "Read the FAQs",
+        "url": "{faqs}",
+        "target": ""
+       }
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Contact | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Get in touch with Byraluxe.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "cart": {
+   "title": "Cart",
+   "slug": "cart",
+   "template": "page-templates/commerce.php",
+   "woo": "cart",
+   "content": "[woocommerce_cart]",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Your bag"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Almost *yours.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Review your selection.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Cart | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Review the items in your Byraluxe bag.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "checkout": {
+   "title": "Checkout",
+   "slug": "checkout",
+   "template": "page-templates/commerce.php",
+   "woo": "checkout",
+   "content": "[woocommerce_checkout]",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Checkout"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "A moment *to finish.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Review your details and place your order.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Checkout | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Checkout for your Byraluxe order.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "account": {
+   "title": "My Account",
+   "slug": "my-account",
+   "template": "page-templates/commerce.php",
+   "woo": "myaccount",
+   "content": "[woocommerce_my_account]",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "My account"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Your *Byraluxe.*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Sign in or create an account to see your orders and saved details.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "My Account | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Your Byraluxe account.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  },
+  "tracking": {
+   "title": "Order Tracking",
+   "slug": "order-tracking",
+   "template": "page-templates/commerce.php",
+   "woo": null,
+   "content": "[woocommerce_order_tracking]",
+   "sections": [
+    {
+     "key": "hero",
+     "label": "Page hero",
+     "fields": [
+      {
+       "name": "eyebrow",
+       "label": "Eyebrow",
+       "type": "text",
+       "default": "Order tracking"
+      },
+      {
+       "name": "heading",
+       "label": "Heading",
+       "type": "text",
+       "default": "Where is *my order?*",
+       "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+      },
+      {
+       "name": "lead",
+       "label": "Intro text",
+       "type": "textarea",
+       "default": "Enter your order number and billing email to see where your order is.",
+       "rows": 4
+      }
+     ]
+    },
+    {
+     "key": "seo",
+     "label": "SEO",
+     "fields": [
+      {
+       "name": "title",
+       "label": "Browser title",
+       "type": "text",
+       "default": "Order Tracking | Byraluxe"
+      },
+      {
+       "name": "description",
+       "label": "Meta description",
+       "type": "textarea",
+       "default": "Track a Byraluxe order.",
+       "rows": 3
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "global": {
+  "sections": [
+   {
+    "key": "brand",
+    "label": "Branding",
+    "fields": [
+     {
+      "name": "logo_word",
+      "label": "Wordmark logo",
+      "type": "image",
+      "default": "logo-word.webp",
+      "instructions": "Suggested ratio 1351 x 353 (transparent). Alt text is edited in the Media Library."
+     },
+     {
+      "name": "logo_mark",
+      "label": "Droplet mark",
+      "type": "image",
+      "default": "logo-mark.webp",
+      "instructions": "Suggested ratio 706 x 1138 (transparent). Alt text is edited in the Media Library."
+     },
+     {
+      "name": "og_image",
+      "label": "Social share image",
+      "type": "image",
+      "default": "og.jpg",
+      "instructions": "Used when a page is shared. Suggested 1200 x 630."
+     },
+     {
+      "name": "site_name",
+      "label": "Brand name",
+      "type": "text",
+      "default": "Byraluxe"
+     }
+    ]
+   },
+   {
+    "key": "header",
+    "label": "Header & menus",
+    "fields": [
+     {
+      "name": "announce",
+      "label": "Announcement bar text",
+      "type": "text",
+      "default": "Discover the art of everyday self-care"
+     },
+     {
+      "name": "mobile_foot",
+      "label": "Mobile menu footer text",
+      "type": "text",
+      "default": "The art of everyday self-care"
+     },
+     {
+      "name": "menu_help",
+      "label": "Menus",
+      "type": "textarea",
+      "default": "Navigation is edited under Appearance > Menus (Primary left, Primary right, Mobile, Footer menus).",
+      "rows": 2,
+      "readonly": 1
+     }
+    ]
+   },
+   {
+    "key": "footer",
+    "label": "Footer",
+    "fields": [
+     {
+      "name": "perks",
+      "label": "Benefit icons row",
+      "type": "repeater",
+      "sub": [
+       {
+        "name": "icon",
+        "label": "Icon",
+        "type": "select",
+        "choices": [
+         "i-drop",
+         "i-leaf",
+         "i-sun",
+         "i-sparkle",
+         "i-sparkles",
+         "i-pearl",
+         "i-jar",
+         "i-dropper",
+         "i-stick",
+         "i-aloe",
+         "i-hands",
+         "i-shield",
+         "i-heart",
+         "i-flower",
+         "i-sugar",
+         "i-bag",
+         "i-search",
+         "i-user",
+         "i-arrow",
+         "i-arrow-ur",
+         "i-chev-l",
+         "i-chev-r",
+         "i-chev-d",
+         "i-plus",
+         "i-minus",
+         "i-close",
+         "i-menu",
+         "i-check",
+         "i-mail",
+         "i-chat",
+         "i-box",
+         "i-feather",
+         "i-hex",
+         "i-noalu",
+         "i-rabbit",
+         "i-sunmoon",
+         "i-wave",
+         "i-bubbles",
+         "i-swirl",
+         "i-exfoliate",
+         "i-sheet",
+         "i-bean",
+         "i-nut",
+         "i-lotus",
+         "i-gift",
+         "i-lock",
+         "i-trash"
+        ],
+        "default": "i-jar",
+        "instructions": "Pick an icon from the Byraluxe icon set."
+       },
+       {
+        "name": "title",
+        "label": "Title",
+        "type": "text",
+        "default": ""
+       },
+       {
+        "name": "text",
+        "label": "Text",
+        "type": "text",
+        "default": ""
+       }
+      ],
+      "default": [
+       {
+        "icon": "i-jar",
+        "title": "Four essentials",
+        "text": "One ritual, from scrub to deodorant"
+       },
+       {
+        "icon": "i-leaf",
+        "title": "Fragrance-free where it counts",
+        "text": "The serum and the deodorant"
+       },
+       {
+        "icon": "i-shield",
+        "title": "Aluminum and paraben free",
+        "text": "The natural deodorant"
+       },
+       {
+        "icon": "i-sheet",
+        "title": "Ingredients, explained",
+        "text": "Every product sheet says what and why"
+       }
+      ],
+      "title_from": "title"
+     },
+     {
+      "name": "col_shop",
+      "label": "Shop column heading",
+      "type": "text",
+      "default": "Shop"
+     },
+     {
+      "name": "col_explore",
+      "label": "Explore column heading",
+      "type": "text",
+      "default": "Explore"
+     },
+     {
+      "name": "col_care",
+      "label": "Customer care column heading",
+      "type": "text",
+      "default": "Customer care"
+     },
+     {
+      "name": "news_heading",
+      "label": "Newsletter heading",
+      "type": "text",
+      "default": "A little luxury in your inbox."
+     },
+     {
+      "name": "news_text",
+      "label": "Newsletter text",
+      "type": "textarea",
+      "default": "Discover new arrivals, product stories and moments of inspiration.",
+      "rows": 2
+     },
+     {
+      "name": "news_button",
+      "label": "Newsletter button",
+      "type": "text",
+      "default": "Join the list"
+     },
+     {
+      "name": "copyright",
+      "label": "Copyright line",
+      "type": "text",
+      "default": "© {year} Byraluxe. All rights reserved.",
+      "instructions": "{year} becomes the current year."
+     },
+     {
+      "name": "footer_note",
+      "label": "Footer note (right side)",
+      "type": "text",
+      "default": ""
+     }
+    ]
+   },
+   {
+    "key": "contact",
+    "label": "Contact details",
+    "fields": [
+     {
+      "name": "phone",
+      "label": "Phone (as shown)",
+      "type": "text",
+      "default": "720-724-6771"
+     },
+     {
+      "name": "phone_tel",
+      "label": "Phone (dial link)",
+      "type": "text",
+      "default": "+17207246771"
+     },
+     {
+      "name": "address",
+      "label": "Mailing address",
+      "type": "textarea",
+      "default": "18121 E. Hampden Ave, unit C-572\nAurora, CO 80013",
+      "rows": 3
+     },
+     {
+      "name": "email",
+      "label": "Email",
+      "type": "text",
+      "default": "",
+      "instructions": "Not supplied yet. Leave empty to hide it."
+     },
+     {
+      "name": "hours",
+      "label": "Business hours",
+      "type": "text",
+      "default": "",
+      "instructions": "Not supplied yet. Leave empty to hide it."
+     }
+    ]
+   },
+   {
+    "key": "social",
+    "label": "Social links",
+    "fields": [
+     {
+      "name": "instagram",
+      "label": "Instagram",
+      "type": "link",
+      "default": {
+       "title": "",
+       "url": "",
+       "target": ""
+      }
+     },
+     {
+      "name": "facebook",
+      "label": "Facebook",
+      "type": "link",
+      "default": {
+       "title": "",
+       "url": "",
+       "target": ""
+      }
+     }
+    ]
+   },
+   {
+    "key": "labels",
+    "label": "Shared labels (bag, search, quick view)",
+    "fields": [
+     {
+      "name": "bag_title",
+      "label": "Bag drawer title",
+      "type": "text",
+      "default": "Your bag"
+     },
+     {
+      "name": "bag_empty_title",
+      "label": "Empty bag title",
+      "type": "text",
+      "default": "Your bag is empty"
+     },
+     {
+      "name": "bag_empty_text",
+      "label": "Empty bag text",
+      "type": "textarea",
+      "default": "Four essentials are waiting. Start with the one your skin is asking for.",
+      "rows": 2
+     },
+     {
+      "name": "bag_empty_button",
+      "label": "Empty bag button",
+      "type": "text",
+      "default": "Shop the collection"
+     },
+     {
+      "name": "bag_checkout",
+      "label": "Checkout button",
+      "type": "text",
+      "default": "Checkout"
+     },
+     {
+      "name": "bag_view",
+      "label": "View bag link",
+      "type": "text",
+      "default": "View full bag"
+     },
+     {
+      "name": "bag_note",
+      "label": "Bag note",
+      "type": "textarea",
+      "default": "Shipping and taxes are calculated at checkout.",
+      "rows": 2
+     },
+     {
+      "name": "search_placeholder",
+      "label": "Search placeholder",
+      "type": "text",
+      "default": "Search products and pages"
+     },
+     {
+      "name": "qv_more",
+      "label": "Quick view link",
+      "type": "text",
+      "default": "Full details"
+     },
+     {
+      "name": "add_label",
+      "label": "Add to bag label",
+      "type": "text",
+      "default": "Add to bag"
+     },
+     {
+      "name": "choose_label",
+      "label": "Choose fragrance label",
+      "type": "text",
+      "default": "Choose fragrance"
+     }
+    ]
+   },
+   {
+    "key": "e404",
+    "label": "404 page",
+    "fields": [
+     {
+      "name": "image",
+      "label": "Image",
+      "type": "image",
+      "default": "logo-mark.webp",
+      "instructions": "Suggested ratio 706 x 1138. Alt text is edited in the Media Library."
+     },
+     {
+      "name": "eyebrow",
+      "label": "Eyebrow",
+      "type": "text",
+      "default": "404"
+     },
+     {
+      "name": "heading",
+      "label": "Heading",
+      "type": "text",
+      "default": "This page has *slipped away.*",
+      "instructions": "Wrap the gold italic words in asterisks, e.g. Indulge in the art of *self-care.*"
+     },
+     {
+      "name": "text",
+      "label": "Text",
+      "type": "text",
+      "default": "Let us take you back to the collection."
+     },
+     {
+      "name": "button",
+      "label": "Button",
+      "type": "link",
+      "default": {
+       "title": "Shop the collection",
+       "url": "{shop}",
+       "target": ""
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "product": {
+  "sections": [
+   {
+    "key": "card",
+    "label": "Card & summary",
+    "fields": [
+     {
+      "name": "tagline",
+      "label": "Tagline words",
+      "type": "repeater",
+      "sub": [
+       {
+        "name": "word",
+        "label": "Word",
+        "type": "text",
+        "default": ""
+       }
+      ],
+      "default": [],
+      "title_from": "word",
+      "instructions": "Short words shown with ✦ between them, e.g. Buff, Cleanse, Glow."
+     },
+     {
+      "name": "badge",
+      "label": "Badge on the product card",
+      "type": "text",
+      "default": ""
+     },
+     {
+      "name": "size_label",
+      "label": "Size shown next to the price",
+      "type": "text",
+      "default": "",
+      "instructions": "e.g. 4 oz"
+     },
+     {
+      "name": "short_line",
+      "label": "Short descriptor",
+      "type": "text",
+      "default": "",
+      "instructions": "Shown when there is no size, and in the bag."
+     },
+     {
+      "name": "step_number",
+      "label": "Ritual step number",
+      "type": "text",
+      "default": ""
+     },
+     {
+      "name": "step_verb",
+      "label": "Ritual step verb",
+      "type": "text",
+      "default": ""
+     }
+    ]
+   },
+   {
+    "key": "copy",
+    "label": "Product copy",
+    "fields": [
+     {
+      "name": "hook",
+      "label": "One-line hook",
+      "type": "textarea",
+      "default": "",
+      "rows": 2
+     },
+     {
+      "name": "body",
+      "label": "Description",
+      "type": "textarea",
+      "default": "",
+      "rows": 4
+     },
+     {
+      "name": "closing",
+      "label": "Closing line",
+      "type": "textarea",
+      "default": "",
+      "rows": 2
+     },
+     {
+      "name": "free_from",
+      "label": "Free-from badges",
+      "type": "repeater",
+      "sub": [
+       {
+        "name": "label",
+        "label": "Label",
+        "type": "text",
+        "default": ""
+       }
+      ],
+      "default": [],
+      "title_from": "label"
+     }
+    ]
+   },
+   {
+    "key": "benefits",
+    "label": "Benefits",
+    "fields": [
+     {
+      "name": "benefits",
+      "label": "Benefits",
+      "type": "repeater",
+      "sub": [
+       {
+        "name": "icon",
+        "label": "Icon",
+        "type": "select",
+        "choices": [
+         "i-drop",
+         "i-leaf",
+         "i-sun",
+         "i-sparkle",
+         "i-sparkles",
+         "i-pearl",
+         "i-jar",
+         "i-dropper",
+         "i-stick",
+         "i-aloe",
+         "i-hands",
+         "i-shield",
+         "i-heart",
+         "i-flower",
+         "i-sugar",
+         "i-bag",
+         "i-search",
+         "i-user",
+         "i-arrow",
+         "i-arrow-ur",
+         "i-chev-l",
+         "i-chev-r",
+         "i-chev-d",
+         "i-plus",
+         "i-minus",
+         "i-close",
+         "i-menu",
+         "i-check",
+         "i-mail",
+         "i-chat",
+         "i-box",
+         "i-feather",
+         "i-hex",
+         "i-noalu",
+         "i-rabbit",
+         "i-sunmoon",
+         "i-wave",
+         "i-bubbles",
+         "i-swirl",
+         "i-exfoliate",
+         "i-sheet",
+         "i-bean",
+         "i-nut",
+         "i-lotus",
+         "i-gift",
+         "i-lock",
+         "i-trash"
+        ],
+        "default": "i-sparkles",
+        "instructions": "Pick an icon from the Byraluxe icon set."
+       },
+       {
+        "name": "title",
+        "label": "Title",
+        "type": "text",
+        "default": ""
+       },
+       {
+        "name": "text",
+        "label": "Text",
+        "type": "textarea",
+        "default": "",
+        "rows": 3
+       }
+      ],
+      "default": [],
+      "title_from": "title"
+     }
+    ]
+   },
+   {
+    "key": "ingredients",
+    "label": "Key ingredients",
+    "fields": [
+     {
+      "name": "ingredients",
+      "label": "Ingredients",
+      "type": "repeater",
+      "sub": [
+       {
+        "name": "icon",
+        "label": "Icon",
+        "type": "select",
+        "choices": [
+         "i-drop",
+         "i-leaf",
+         "i-sun",
+         "i-sparkle",
+         "i-sparkles",
+         "i-pearl",
+         "i-jar",
+         "i-dropper",
+         "i-stick",
+         "i-aloe",
+         "i-hands",
+         "i-shield",
+         "i-heart",
+         "i-flower",
+         "i-sugar",
+         "i-bag",
+         "i-search",
+         "i-user",
+         "i-arrow",
+         "i-arrow-ur",
+         "i-chev-l",
+         "i-chev-r",
+         "i-chev-d",
+         "i-plus",
+         "i-minus",
+         "i-close",
+         "i-menu",
+         "i-check",
+         "i-mail",
+         "i-chat",
+         "i-box",
+         "i-feather",
+         "i-hex",
+         "i-noalu",
+         "i-rabbit",
+         "i-sunmoon",
+         "i-wave",
+         "i-bubbles",
+         "i-swirl",
+         "i-exfoliate",
+         "i-sheet",
+         "i-bean",
+         "i-nut",
+         "i-lotus",
+         "i-gift",
+         "i-lock",
+         "i-trash"
+        ],
+        "default": "i-sparkles",
+        "instructions": "Pick an icon from the Byraluxe icon set."
+       },
+       {
+        "name": "title",
+        "label": "Title",
+        "type": "text",
+        "default": ""
+       },
+       {
+        "name": "text",
+        "label": "Text",
+        "type": "textarea",
+        "default": "",
+        "rows": 3
+       }
+      ],
+      "default": [],
+      "title_from": "title"
+     }
+    ]
+   },
+   {
+    "key": "use",
+    "label": "How to use",
+    "fields": [
+     {
+      "name": "use_title",
+      "label": "Section title",
+      "type": "text",
+      "default": ""
+     },
+     {
+      "name": "use_text",
+      "label": "Text",
+      "type": "textarea",
+      "default": "",
+      "rows": 4
+     }
+    ]
+   },
+   {
+    "key": "images",
+    "label": "Editorial images",
+    "fields": [
+     {
+      "name": "img_life",
+      "label": "Styled photo",
+      "type": "image",
+      "default": "",
+      "instructions": "Second image in the product gallery. The main photo and extra gallery images are set in the standard WooCommerce boxes."
+     },
+     {
+      "name": "img_flyer",
+      "label": "Full product sheet",
+      "type": "image",
+      "default": "",
+      "instructions": "Shown in the lightbox and on the Ingredients page."
+     },
+     {
+      "name": "img_circle",
+      "label": "Round thumbnail (home page)",
+      "type": "image",
+      "default": "",
+      "instructions": "Suggested ratio 1:1 square. Alt text is edited in the Media Library."
+     },
+     {
+      "name": "img_note",
+      "label": "Product note photo",
+      "type": "image",
+      "default": "",
+      "instructions": "Suggested ratio 1:1 square. Alt text is edited in the Media Library."
+     },
+     {
+      "name": "img_ritual",
+      "label": "Ritual image",
+      "type": "image",
+      "default": "",
+      "instructions": "Suggested ratio 4:5 portrait. Alt text is edited in the Media Library."
+     }
+    ]
+   }
+  ]
+ },
+ "alts": {
+  "hero-left.webp": "The Byraluxe Hyaluronic + Aloe Serum bottle on black marble with a golden droplet falling into a pool of liquid gold",
+  "hero-right.webp": "The Byraluxe Crushed Pearl Body Butter jar on a travertine column with a strand of pearls and champagne silk",
+  "about-a.webp": "A woman in a soft white robe smoothing whipped body butter onto her shoulder at a marble vanity beside the open Byraluxe jar",
+  "about-b.webp": "Top-down flat-lay of the four Byraluxe products on cream linen with pampas grass, a pearl shell and white ranunculus",
+  "spotlight.webp": "Byraluxe Crushed Pearl Body Butter on a black marble pedestal with pearls and a pearl shell",
+  "pill-pearl.webp": "Whipped pearl butter",
+  "pill-sugar.webp": "Sugar crystals",
+  "pill-gel.webp": "Aloe and water droplets",
+  "group-dark.webp": "All four Byraluxe products on black stone with gold reflections",
+  "story-a.webp": "Cupped hands holding whipped shea butter dotted with pearls",
+  "story-b.webp": "Close-up of the black and gold Byraluxe label on the Crushed Pearl Body Butter jar with pearls",
+  "ingredients.webp": "Spirulina powder, tapioca starch, kaolin clay and vitamin E capsules on pale marble",
+  "account.webp": "An ivory silk robe on a gold hook beside a sunlit window and white orchids",
+  "mosaic-1.webp": "Open pearl shell with three luminous pearls",
+  "mosaic-2.webp": "Polished gold jar lid rim in soft golden light",
+  "mosaic-3.webp": "Clear glycerin droplets on glass",
+  "mosaic-4.webp": "White frangipani flower beside sugar crystals",
+  "mosaic-5.webp": "Champagne silk with a strand of pearls",
+  "mosaic-6.webp": "Lit ivory candle beside rolled spa towels",
+  "mosaic-7.webp": "Blush rose petals in a brushed-gold dish",
+  "mosaic-8.webp": "Four gold-rimmed dishes of sugar, pearl powder, aloe gel and shea butter",
+  "logo-word.webp": "Byraluxe",
+  "logo-mark.webp": "",
+  "og.jpg": "Byraluxe luxury body care",
+  "sugar-scrub.webp": "Byraluxe Sugar Scrub jar with black and gold label beside a white flower and sugar crystals",
+  "pdp-sugar-scrub.webp": "Sugar Scrub styled shot",
+  "flyer-sugar-scrub.webp": "Sugar Scrub product information sheet",
+  "note-sugar-scrub.webp": "Sugar Scrub close-up",
+  "scrub-life.webp": "Sugar Scrub lifestyle",
+  "body-butter.webp": "Byraluxe Crushed Pearl Body Butter jar with gold lid on champagne silk with two pearls",
+  "pdp-body-butter.webp": "Crushed Pearl Body Butter styled shot",
+  "flyer-body-butter.webp": "Crushed Pearl Body Butter product information sheet",
+  "note-body-butter.webp": "Crushed Pearl Body Butter close-up",
+  "ritual-hands.webp": "Crushed Pearl Body Butter lifestyle",
+  "serum.webp": "Byraluxe Hyaluronic + Aloe Serum dropper bottle with aloe leaf slices and water droplets",
+  "pdp-serum.webp": "Hyaluronic + Aloe Serum styled shot",
+  "flyer-serum.webp": "Hyaluronic + Aloe Serum product information sheet",
+  "note-serum.webp": "Hyaluronic + Aloe Serum close-up",
+  "serum-life.webp": "Hyaluronic + Aloe Serum lifestyle",
+  "deodorant.webp": "Byraluxe Natural Deodorant stick with sunflower, shea nut and green leaves",
+  "pdp-deodorant.webp": "Natural Deodorant styled shot",
+  "flyer-deodorant.webp": "Natural Deodorant product information sheet",
+  "note-deodorant.webp": "Natural Deodorant close-up",
+  "deodorant-life.webp": "Natural Deodorant lifestyle"
+ },
+ "media": [
+  "about-a.webp",
+  "about-b.webp",
+  "account.webp",
+  "body-butter.webp",
+  "circle-body-butter.webp",
+  "circle-deodorant.webp",
+  "circle-serum.webp",
+  "circle-sugar-scrub.webp",
+  "deodorant-life.webp",
+  "deodorant.webp",
+  "flyer-body-butter.webp",
+  "flyer-deodorant.webp",
+  "flyer-serum.webp",
+  "flyer-sugar-scrub.webp",
+  "group-dark.webp",
+  "group-light.webp",
+  "help-contact.webp",
+  "help-faq.webp",
+  "help-home.webp",
+  "hero-left.webp",
+  "hero-right.webp",
+  "ingredients.webp",
+  "logo-mark.webp",
+  "logo-word.webp",
+  "mosaic-1.webp",
+  "mosaic-2.webp",
+  "mosaic-3.webp",
+  "mosaic-4.webp",
+  "mosaic-5.webp",
+  "mosaic-6.webp",
+  "mosaic-7.webp",
+  "mosaic-8.webp",
+  "note-body-butter.webp",
+  "note-deodorant.webp",
+  "note-serum.webp",
+  "note-sugar-scrub.webp",
+  "og.jpg",
+  "panel-aloe.webp",
+  "panel-pearl.webp",
+  "panel-shea.webp",
+  "pdp-body-butter.webp",
+  "pdp-deodorant.webp",
+  "pdp-serum.webp",
+  "pdp-sugar-scrub.webp",
+  "pill-gel.webp",
+  "pill-pearl.webp",
+  "pill-sugar.webp",
+  "ritual-hands.webp",
+  "scrub-life.webp",
+  "serum-life.webp",
+  "serum.webp",
+  "spotlight.webp",
+  "story-a.webp",
+  "story-b.webp",
+  "sugar-scrub.webp"
+ ],
+ "icons": [
+  "i-drop",
+  "i-leaf",
+  "i-sun",
+  "i-sparkle",
+  "i-sparkles",
+  "i-pearl",
+  "i-jar",
+  "i-dropper",
+  "i-stick",
+  "i-aloe",
+  "i-hands",
+  "i-shield",
+  "i-heart",
+  "i-flower",
+  "i-sugar",
+  "i-bag",
+  "i-search",
+  "i-user",
+  "i-arrow",
+  "i-arrow-ur",
+  "i-chev-l",
+  "i-chev-r",
+  "i-chev-d",
+  "i-plus",
+  "i-minus",
+  "i-close",
+  "i-menu",
+  "i-check",
+  "i-mail",
+  "i-chat",
+  "i-box",
+  "i-feather",
+  "i-hex",
+  "i-noalu",
+  "i-rabbit",
+  "i-sunmoon",
+  "i-wave",
+  "i-bubbles",
+  "i-swirl",
+  "i-exfoliate",
+  "i-sheet",
+  "i-bean",
+  "i-nut",
+  "i-lotus",
+  "i-gift",
+  "i-lock",
+  "i-trash"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": { "php": "8.3", "wp": "latest" },
+  "features": { "networking": true },
+  "login": true,
+  "steps": [
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "woocommerce" }, "options": { "activate": true } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "secure-custom-fields" }, "options": { "activate": true } },
+    { "step": "installPlugin", "pluginData": { "resource": "wordpress.org/plugins", "slug": "contact-form-7" }, "options": { "activate": true } },
+    { "step": "installTheme", "themeData": { "resource": "url", "url": "https://byraluxe-wp-demo.vercel.app/byraluxe-theme.zip" }, "options": { "activate": true } },
+    {
+      "step": "runPHP",
+      "code": "<?php require_once '/wordpress/wp-load.php'; wp_set_current_user( 1 ); @set_time_limit( 0 ); foreach ( array_keys( bx_setup_steps() ) as $s ) { $fn = 'bx_step_' . $s; $o = 0; do { $r = $fn( $o, false ); $o = $r['next']; } while ( empty( $r['done'] ) ); } update_option( 'woocommerce_coming_soon', 'no' ); update_option( 'woocommerce_cod_settings', array( 'enabled' => 'yes', 'title' => 'Cash on delivery', 'description' => 'Demo store: no payment is taken.', 'instructions' => '' ) ); flush_rewrite_rules( false );"
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+[
+ {
+  "slug": "sugar-scrub",
+  "name": "Sugar Scrub",
+  "price": 12,
+  "category": "body",
+  "menu_order": 1,
+  "size": "4 oz",
+  "attribute": {
+   "name": "Fragrance",
+   "options": [
+    "Safarious",
+    "Ifadara"
+   ],
+   "notes": [
+    "Male fragrance",
+    "Female fragrance"
+   ]
+  },
+  "img": "sugar-scrub.webp",
+  "alt": "Byraluxe Sugar Scrub jar with black and gold label beside a white flower and sugar crystals",
+  "gallery": [
+   "pdp-sugar-scrub.webp",
+   "flyer-sugar-scrub.webp"
+  ],
+  "scf": {
+   "tagline": [
+    {
+     "word": "Buff"
+    },
+    {
+     "word": "Cleanse"
+    },
+    {
+     "word": "Glow"
+    }
+   ],
+   "badge": "Whipped",
+   "size_label": "4 oz",
+   "short_line": "Whipped sugar scrub",
+   "step_number": "01",
+   "step_verb": "Exfoliate",
+   "hook": "Dull skin? Time to buff away the buildup.",
+   "body": "Meet Byraluxe Sugar Scrub, your self-care essential for smoother, softer, refreshed-looking skin.",
+   "closing": "Buff. Cleanse. Glow.",
+   "free_from": [],
+   "benefits": [
+    {
+     "icon": "i-sparkles",
+     "title": "Gently exfoliates",
+     "text": "Sugar crystals help buff away dead surface skin cells, leaving skin feeling smoother and softer."
+    },
+    {
+     "icon": "i-bubbles",
+     "title": "Cleanses while exfoliating",
+     "text": "The whipped soap base creates a creamy lather that helps wash away dirt, excess oil and everyday buildup."
+    },
+    {
+     "icon": "i-drop",
+     "title": "Leaves skin feeling soft",
+     "text": "Glycerin and other moisturizing ingredients help reduce the dry, stripped feeling associated with some cleansers."
+    },
+    {
+     "icon": "i-sun",
+     "title": "Helps improve the look of dull skin",
+     "text": "Removing dead surface cells can reveal skin that looks fresher, smoother and more radiant."
+    },
+    {
+     "icon": "i-leaf",
+     "title": "Smooths rough areas",
+     "text": "Great for areas prone to roughness, such as elbows, knees, legs, hands and feet."
+    },
+    {
+     "icon": "i-swirl",
+     "title": "Luxurious whipped texture",
+     "text": "The fluffy, creamy texture turns an everyday shower into a more indulgent self-care experience."
+    }
+   ],
+   "ingredients": [
+    {
+     "icon": "i-sugar",
+     "title": "Sugar crystals",
+     "text": "Natural exfoliant that gently removes dull, dead skin cells."
+    },
+    {
+     "icon": "i-swirl",
+     "title": "Whipped soap base",
+     "text": "Creates a rich, creamy lather to cleanse and nourish while you scrub."
+    },
+    {
+     "icon": "i-sunmoon",
+     "title": "Vitamin E",
+     "text": "Helps condition and protect skin for a soft, healthy feel."
+    },
+    {
+     "icon": "i-drop",
+     "title": "Glycerin",
+     "text": "A humectant that helps skin retain moisture."
+    },
+    {
+     "icon": "i-leaf",
+     "title": "Plant-derived ingredients",
+     "text": "Carefully chosen to support smooth, soft, healthy skin."
+    }
+   ],
+   "use_title": "From the product sheet",
+   "use_text": "Combines the experience of a body scrub and a foaming cleanser in one. Exfoliation creates a smoother surface before applying body butter, lotion or body oil.",
+   "img_life": "pdp-sugar-scrub.webp",
+   "img_flyer": "flyer-sugar-scrub.webp",
+   "img_circle": "circle-sugar-scrub.webp",
+   "img_note": "note-sugar-scrub.webp",
+   "img_ritual": "scrub-life.webp"
+  }
+ },
+ {
+  "slug": "crushed-pearl-body-butter",
+  "name": "Crushed Pearl Body Butter",
+  "price": 30,
+  "category": "body",
+  "menu_order": 2,
+  "size": "8 oz",
+  "attribute": {
+   "name": "Fragrance",
+   "options": [
+    "Safarious",
+    "Ifadara"
+   ],
+   "notes": [
+    "Male fragrance",
+    "Female fragrance"
+   ]
+  },
+  "img": "body-butter.webp",
+  "alt": "Byraluxe Crushed Pearl Body Butter jar with gold lid on champagne silk with two pearls",
+  "gallery": [
+   "pdp-body-butter.webp",
+   "flyer-body-butter.webp"
+  ],
+  "scf": {
+   "tagline": [
+    {
+     "word": "Nourish"
+    },
+    {
+     "word": "Soften"
+    },
+    {
+     "word": "Illuminate"
+    }
+   ],
+   "badge": "Pearl powder",
+   "size_label": "8 oz",
+   "short_line": "Whipped body butter",
+   "step_number": "03",
+   "step_verb": "Nourish",
+   "hook": "Dry skin? Wrap it in a little luxury.",
+   "body": "Meet Byraluxe Crushed Pearl Body Butter, a rich, nourishing moisturizer that helps soften rough-feeling skin and leave it feeling smooth, silky, and beautifully radiant.",
+   "closing": "Your daily reminder to slow down, nourish your skin, and indulge a little. Nourish. Soften. Illuminate.",
+   "free_from": [],
+   "benefits": [
+    {
+     "icon": "i-leaf",
+     "title": "Nourish",
+     "text": "Shea, kokum, cupuaçu, safflower and green coffee create the rich emollient base that nourishes and supports the skin’s natural moisture barrier."
+    },
+    {
+     "icon": "i-drop",
+     "title": "Soften",
+     "text": "The high butter content helps soften rough, dry-feeling skin, while arrowroot helps keep the finish from feeling excessively greasy."
+    },
+    {
+     "icon": "i-sun",
+     "title": "Illuminate",
+     "text": "Mineral-rich pearl powder helps promote a luminous appearance, for skin that looks radiant, refined and beautifully illuminated."
+    },
+    {
+     "icon": "i-swirl",
+     "title": "Rich, non-greasy finish",
+     "text": "A soft, smooth, silky feel."
+    },
+    {
+     "icon": "i-sparkles",
+     "title": "Premium intensive moisturizer",
+     "text": "For dry, dull-looking skin."
+    },
+    {
+     "icon": "i-hands",
+     "title": "Daily luxury self-care",
+     "text": "For healthy-looking skin."
+    }
+   ],
+   "ingredients": [
+    {
+     "icon": "i-nut",
+     "title": "Shea butter",
+     "text": "Part of the rich emollient base that nourishes the skin."
+    },
+    {
+     "icon": "i-nut",
+     "title": "Kokum butter",
+     "text": "Part of the rich emollient base that supports the skin’s natural moisture barrier."
+    },
+    {
+     "icon": "i-nut",
+     "title": "Cupuaçu butter",
+     "text": "Part of the rich emollient base."
+    },
+    {
+     "icon": "i-flower",
+     "title": "Safflower oil",
+     "text": "Part of the rich emollient base."
+    },
+    {
+     "icon": "i-bean",
+     "title": "Green coffee",
+     "text": "Part of the rich emollient base."
+    },
+    {
+     "icon": "i-feather",
+     "title": "Arrowroot",
+     "text": "Helps keep the finish from feeling excessively greasy."
+    },
+    {
+     "icon": "i-pearl",
+     "title": "Crushed pearl powder",
+     "text": "Mineral-rich; helps promote a luminous appearance."
+    }
+   ],
+   "use_title": "From the product sheet",
+   "use_text": "Whipped into a rich body butter for daily use on dry, dull-looking skin. Pair it after the scrub for a full ritual.",
+   "img_life": "pdp-body-butter.webp",
+   "img_flyer": "flyer-body-butter.webp",
+   "img_circle": "circle-body-butter.webp",
+   "img_note": "note-body-butter.webp",
+   "img_ritual": "ritual-hands.webp"
+  }
+ },
+ {
+  "slug": "hyaluronic-aloe-serum",
+  "name": "Hyaluronic + Aloe Serum",
+  "price": 25,
+  "category": "skin",
+  "menu_order": 3,
+  "size": "2 oz",
+  "attribute": null,
+  "img": "serum.webp",
+  "alt": "Byraluxe Hyaluronic + Aloe Serum dropper bottle with aloe leaf slices and water droplets",
+  "gallery": [
+   "pdp-serum.webp",
+   "flyer-serum.webp"
+  ],
+  "scf": {
+   "tagline": [
+    {
+     "word": "Hydrate"
+    },
+    {
+     "word": "Plump"
+    },
+    {
+     "word": "Soothe"
+    },
+    {
+     "word": "Protect"
+    }
+   ],
+   "badge": "Fragrance-free",
+   "size_label": "2 oz",
+   "short_line": "Hyaluronic acid and aloe facial serum",
+   "step_number": "02",
+   "step_verb": "Hydrate",
+   "hook": "Your skin is thirsty. Give it a hydration boost.",
+   "body": "Meet Byraluxe Hyaluronic + Aloe Serum, a lightweight daily essential that helps hydrate, plump, and soothe your skin for a softer, smoother, dewy-looking glow.",
+   "closing": "A few drops. A fresh glow. A little extra love for your skin.",
+   "free_from": [
+    {
+     "label": "Fragrance-free"
+    }
+   ],
+   "benefits": [
+    {
+     "icon": "i-drop",
+     "title": "Deep hydration",
+     "text": "Hyaluronic acid attracts and retains water at the skin’s surface, helping dehydrated skin feel more moisturized."
+    },
+    {
+     "icon": "i-sparkle",
+     "title": "Plumper-looking skin",
+     "text": "Increased hydration can temporarily make skin appear smoother, fuller and more supple."
+    },
+    {
+     "icon": "i-aloe",
+     "title": "Soothes & comforts",
+     "text": "Aloe vera provides a cooling, soothing feel, especially for dry or stressed-feeling skin."
+    },
+    {
+     "icon": "i-shield",
+     "title": "Supports the moisture barrier",
+     "text": "Glycerin and other humectants help maintain moisture and reduce the dry, tight feeling associated with dehydration."
+    },
+    {
+     "icon": "i-wave",
+     "title": "Softens skin texture",
+     "text": "Regular hydration leaves skin feeling softer, smoother and more comfortable."
+    },
+    {
+     "icon": "i-sparkles",
+     "title": "Improves the appearance of fine lines",
+     "text": "Hydrating and plumping the skin can help fine lines caused or accentuated by dryness appear less noticeable."
+    }
+   ],
+   "ingredients": [
+    {
+     "icon": "i-drop",
+     "title": "Hyaluronic acid",
+     "text": "Attracts and retains moisture."
+    },
+    {
+     "icon": "i-aloe",
+     "title": "Aloe vera",
+     "text": "Soothes and comforts skin."
+    },
+    {
+     "icon": "i-wave",
+     "title": "Glycerin and humectants",
+     "text": "Help maintain moisture and support the moisture barrier."
+    }
+   ],
+   "use_title": "How to use",
+   "use_text": "Apply to slightly damp skin and follow with moisturizer to help seal in hydration. Use before moisturizer, sunscreen or makeup, morning and evening.",
+   "img_life": "pdp-serum.webp",
+   "img_flyer": "flyer-serum.webp",
+   "img_circle": "circle-serum.webp",
+   "img_note": "note-serum.webp",
+   "img_ritual": "serum-life.webp"
+  }
+ },
+ {
+  "slug": "natural-deodorant",
+  "name": "Natural Deodorant",
+  "price": 12,
+  "category": "underarm",
+  "menu_order": 4,
+  "size": "2 oz",
+  "attribute": null,
+  "img": "deodorant.webp",
+  "alt": "Byraluxe Natural Deodorant stick with sunflower, shea nut and green leaves",
+  "gallery": [
+   "pdp-deodorant.webp",
+   "flyer-deodorant.webp"
+  ],
+  "scf": {
+   "tagline": [
+    {
+     "word": "Clean"
+    },
+    {
+     "word": "Effective"
+    },
+    {
+     "word": "Skin-loving"
+    }
+   ],
+   "badge": "Aluminum free",
+   "size_label": "2 oz",
+   "short_line": "Natural deodorant tube",
+   "step_number": "04",
+   "step_verb": "Refresh",
+   "hook": "Freshness that feels good on your skin.",
+   "body": "Meet Byraluxe Natural Deodorant, made for your everyday routine with odor control and skin-loving ingredients to help keep you feeling fresh and confident.",
+   "closing": "A little care goes a long way. Stay fresh, naturally.",
+   "free_from": [
+    {
+     "label": "Aluminum free"
+    },
+    {
+     "label": "Paraben free"
+    },
+    {
+     "label": "Fragrance free"
+    },
+    {
+     "label": "Cruelty free"
+    }
+   ],
+   "benefits": [
+    {
+     "icon": "i-shield",
+     "title": "Effective odor control",
+     "text": "Magnesium oil and sodium bicarbonate work together to neutralize odor and keep you feeling fresh all day."
+    },
+    {
+     "icon": "i-drop",
+     "title": "Nourishes & softens skin",
+     "text": "Shea butter, sunflower seed oil and vitamin E moisturize and help keep delicate underarm skin soft, smooth and healthy."
+    },
+    {
+     "icon": "i-feather",
+     "title": "Absorbs moisture naturally",
+     "text": "Tapioca starch and kaolin clay help absorb moisture for a clean, dry and comfortable feel."
+    },
+    {
+     "icon": "i-sparkles",
+     "title": "Antioxidant care",
+     "text": "Spirulina extract delivers antioxidant-rich benefits to support and protect the skin."
+    },
+    {
+     "icon": "i-hex",
+     "title": "Smooth glide formula",
+     "text": "Beeswax creates a silky, easy application and helps maintain the perfect texture and consistency."
+    },
+    {
+     "icon": "i-leaf",
+     "title": "Clean & skin-loving ingredients",
+     "text": "Thoughtfully chosen, natural ingredients you can feel good about, every day."
+    }
+   ],
+   "ingredients": [
+    {
+     "icon": "i-nut",
+     "title": "Shea butter",
+     "text": "Deeply nourishes and helps maintain soft, healthy skin."
+    },
+    {
+     "icon": "i-flower",
+     "title": "Sunflower seed oil",
+     "text": "Lightweight moisture that helps soothe and protect."
+    },
+    {
+     "icon": "i-feather",
+     "title": "Tapioca starch",
+     "text": "Naturally absorbs moisture for a fresh, clean feel."
+    },
+    {
+     "icon": "i-lotus",
+     "title": "Kaolin clay",
+     "text": "Helps absorb wetness while allowing skin to breathe."
+    },
+    {
+     "icon": "i-leaf",
+     "title": "Spirulina extract",
+     "text": "Rich in antioxidants to help support healthy-looking skin."
+    },
+    {
+     "icon": "i-sunmoon",
+     "title": "Vitamin E",
+     "text": "Helps nourish and protect for healthier, more resilient skin."
+    }
+   ],
+   "use_title": "From the product sheet",
+   "use_text": "A smooth glide stick for everyday freshness, made with magnesium oil, sodium bicarbonate, shea butter, sunflower seed oil, vitamin E, tapioca starch, kaolin clay, spirulina extract and beeswax.",
+   "img_life": "pdp-deodorant.webp",
+   "img_flyer": "flyer-deodorant.webp",
+   "img_circle": "circle-deodorant.webp",
+   "img_note": "note-deodorant.webp",
+   "img_ritual": "deodorant-life.webp"
+  }
+ }
+]

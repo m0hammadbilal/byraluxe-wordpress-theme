@@ -1,0 +1,14 @@
+<?php
+/**
+ * Template Name: Byraluxe Our Story
+ *
+ * @package Byraluxe
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+get_header();
+bx_ctx( get_queried_object_id() );
+get_template_part( 'template-parts/story' );
+get_footer();
